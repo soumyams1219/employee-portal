@@ -85,7 +85,7 @@ npm run start
 
 - **Dashboard:** `screenshots/desktop_view.png`
 - **Mobile View:** `screenshots/mobile_view.png`
-- **Live Demo:** https://smart-task-manager-two-sigma.vercel.app/
+- **Live Demo:** https://employee-portal-chi-five.vercel.app/
 - **GitHub Repository:** https://github.com/soumyams1219/employee-portal
 
 ## Key App Router Concepts Demonstrated
